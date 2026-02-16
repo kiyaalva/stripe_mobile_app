@@ -1,1 +1,4 @@
 /venv
+# Large videos
+*.mp4
+
