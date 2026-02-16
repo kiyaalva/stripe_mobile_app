@@ -1,4 +1,13 @@
 /venv
-# Large videos
-*.mp4
+/server/.env
+/client/.env
+/server/config/.env
+/client/config/.env
+/server/config/db.js
+/client/config/db.js
+/server/config/db.js    \
+
+# env files
+.env
+**/.env
 
